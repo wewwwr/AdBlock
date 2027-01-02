@@ -1,5 +1,5 @@
 # Unparsed Shadowrocket / Surge source lines
-# Generated: 2027-01-01 09:21 UTC
+# Generated: 2027-01-02 08:49 UTC
 # Total unparsed lines: 230
 # Sources with unparsed lines: 4
 
